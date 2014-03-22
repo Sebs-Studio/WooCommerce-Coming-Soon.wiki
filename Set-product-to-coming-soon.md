@@ -7,3 +7,5 @@ For the filter to work you also need to set the product stock status to "Out of 
 When you are happy with the settings, press "Save Changes".
 
 Now when you view the product page you will see the new Stock Status message and the 'Add to Cart' button will also be removed.
+
+![Single Product Page](https://raw.githubusercontent.com/seb86/WooCommerce-Coming-Soon/master/screenshot-2.png)
