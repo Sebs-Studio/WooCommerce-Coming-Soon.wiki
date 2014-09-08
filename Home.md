@@ -1,1 +1,1 @@
-Welcome to the WooCommerce-Coming-Soon wiki!
+Welcome to the WooCommerce Coming Soon documentation.
